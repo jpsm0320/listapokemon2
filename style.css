@@ -1,0 +1,12 @@
+.poke-card {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.poke-card:hover {
+    transform: scale(1.05);
+}
+
+.poke-card:hover {
+    background-color: red;
+}
